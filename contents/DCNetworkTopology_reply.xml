@@ -1,0 +1,35 @@
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xml:base="http://ps.kyungnam.ac.kr/2024/cim#">
+
+<cim:ConnectivityNode rdf:ID="1000"><cim:IdentifiedObject.aliasName>ConnectivityNode1000</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>ConnectivityNode1000</cim:IdentifiedObject.name></cim:ConnectivityNode>
+
+<cim:Terminal rdf:ID="10000"><cim:IdentifiedObject.aliasName>Terminal10000</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>Terminal10000</cim:IdentifiedObject.name><cim:Terminal.ConnectivityNode rdf:resource="1000"/><cim:Terminal.ConductingEquipment rdf:resource="700"/></cim:Terminal>
+
+<cim:VsConverter rdf:ID="700"><cim:IdentifiedObject.aliasName>VsConverter700</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>VsConverter700</cim:IdentifiedObject.name><cim:ACDCConverter.uc>22900.0</cim:ACDCConverter.uc><cim:ACDCConverter.ratedUdc>18700.0</cim:ACDCConverter.ratedUdc><cim:ACDCConverter.baseS>40000000</cim:ACDCConverter.baseS></cim:VsConverter>
+
+<cim:ACDCConverterDCTerminal rdf:ID="100"><cim:IdentifiedObject.aliasName>ACDCConverterDCTerminal100</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>ACDCConverterDCTerminal100</cim:IdentifiedObject.name><cim:DCBaseTerminal.DCNode rdf:resource="5000"/><cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="700"/></cim:ACDCConverterDCTerminal>
+
+<cim:DCBusbar rdf:ID="800"><cim:IdentifiedObject.aliasName>DCBusbar800</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCBusbar800</cim:IdentifiedObject.name></cim:DCBusbar>
+
+<cim:DCNode rdf:ID="5000"><cim:IdentifiedObject.aliasName>DCNode5000</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCNode5000</cim:IdentifiedObject.name></cim:DCNode>
+
+<cim:DCTerminal rdf:ID="60000"><cim:IdentifiedObject.aliasName>DCTerminal60000</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCTerminal60000</cim:IdentifiedObject.name><cim:DCBaseTerminal.DCNode rdf:resource="5000"/><cim:DCTerminal.DCConductingEquipment rdf:resource="800"/></cim:DCTerminal>
+
+<cim:DCSwitch rdf:ID="200"><cim:IdentifiedObject.aliasName>DCSwitch200</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCSwitch200</cim:IdentifiedObject.name><cim:DCSwitch.open>0</cim:DCSwitch.open><cim:DCSwitch.normalOpen>0</cim:DCSwitch.normalOpen></cim:DCSwitch>
+
+<cim:DCEnergyConsumer rdf:ID="600"><cim:IdentifiedObject.aliasName>DCEnergyConsumer600</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCEnergyConsumer600</cim:IdentifiedObject.name><cim:DCEnergyConsumer.pfixed>2000000</cim:DCEnergyConsumer.pfixed></cim:DCEnergyConsumer>
+
+<cim:DCLineSegment rdf:ID="300"><cim:IdentifiedObject.aliasName>DCLineSegment300</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCLineSegment300</cim:IdentifiedObject.name><cim:DCLineSegment.length>2000</cim:DCLineSegment.length><cim:DCLineSegment.PerLengthParameter rdf:resource="380"/></cim:DCLineSegment>
+
+<cim:PerLengthDCLineParameter rdf:ID="380"><cim:IdentifiedObject.aliasName>PerLengthDCLineParameter380</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>ACSR160</cim:IdentifiedObject.name><cim:PerLengthDCLineParameter.capacitance>0.001</cim:PerLengthDCLineParameter.capacitance><cim:PerLengthDCLineParameter.inductance>0.001</cim:PerLengthDCLineParameter.inductance><cim:PerLengthDCLineParameter.resistance>0.2024</cim:PerLengthDCLineParameter.resistance></cim:PerLengthDCLineParameter>
+
+<cim:DCJunction rdf:ID="500"><cim:IdentifiedObject.aliasName>DCJunction500</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCJunction500</cim:IdentifiedObject.name></cim:DCJunction>
+
+<cim:DCPowerElectronicsConnection rdf:ID="160"><cim:IdentifiedObject.aliasName>DCPowerElectronicsConnection160</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCPowerElectronicsConnection160</cim:IdentifiedObject.name></cim:DCPowerElectronicsConnection>
+
+<cim:BatteryUnit rdf:ID="180"><cim:IdentifiedObject.aliasName>BatteryUnit180</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>BatteryUnit180</cim:IdentifiedObject.name><cim:BatteryUnit.ratedE>15000</cim:BatteryUnit.ratedE><cim:PowerElectronicsUnit.DCPowerElectronicsConnection rdf:resource="160"/></cim:BatteryUnit>
+
+<cim:ACDCSoftOpenPoint rdf:ID="720"><cim:IdentifiedObject.aliasName>ACDCSoftOpenPoint720</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>ACDCSoftOpenPoint720</cim:IdentifiedObject.name><cim:ACDCConverter.baseS>5000000</cim:ACDCConverter.baseS></cim:ACDCSoftOpenPoint>
+
+<cim:DCDCSoftOpenPoint rdf:ID="770"><cim:IdentifiedObject.aliasName>DCDCSoftOpenPoint770</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCDCSoftOpenPoint770</cim:IdentifiedObject.name><cim:DCDCSoftOpenPoint.capacity>5000000</cim:DCDCSoftOpenPoint.capacity></cim:DCDCSoftOpenPoint>
+
+</rdf:RDF>

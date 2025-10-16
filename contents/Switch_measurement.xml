@@ -1,0 +1,19 @@
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xml:base="http://ps.kyungnam.ac.kr/2024/cim#"><cim:DCSwitch rdf:ID="1012"><cim:IdentifiedObject.aliasName>DCSwitch1012</cim:IdentifiedObject.aliasName></cim:DCSwitch>
+
+<cim:DCNode rdf:ID="10001"><cim:IdentifiedObject.aliasName>DCNode10001</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCNode10001</cim:IdentifiedObject.name></cim:DCNode>
+
+<cim:DCTerminal rdf:ID="100001"><cim:IdentifiedObject.aliasName>DCTerminal100001</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DCTerminal100001</cim:IdentifiedObject.name><cim:DCTerminal.DCConductingEquipment rdf:resource="1012"/><cim:DCTerminal.DCNode rdf:resource="10001"/></cim:DCTerminal>
+
+<cim:Analog rdf:ID="600000001"><cim:IdentifiedObject.aliasName>Analog600000001</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>Analog600000001</cim:IdentifiedObject.name><cim:Measurement.measurementType>Voltage</cim:Measurement.measurementType><cim:Analog.Terminal rdf:resource="100001"/></cim:Analog>
+
+<cim:Analog rdf:ID="600000002"><cim:IdentifiedObject.aliasName>Analog600000002</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>Analog600000002</cim:IdentifiedObject.name><cim:Measurement.measurementType>Current</cim:Measurement.measurementType><cim:Analog.Terminal rdf:resource="100001"/></cim:Analog>
+
+<cim:Discrete rdf:ID="700000001"><cim:IdentifiedObject.aliasName>Discrete700000001</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>Discrete700000001</cim:IdentifiedObject.name><cim:Measurement.measurementType>DCSwitchOpen</cim:Measurement.measurementType><cim:Discrete.Terminal rdf:resource="100001"/></cim:Discrete>
+
+<cim:AnalogValue rdf:ID="1004100410"><cim:IdentifiedObject.aliasName>AnalogValue1004100410</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>AnalogValue1004100410</cim:IdentifiedObject.name><cim:MeasurementValue.timeStamp>2024-08-13T19:33:00.000</cim:MeasurementValue.timeStamp><cim:AnalogValue.value>72.2</cim:AnalogValue.value><cim:AnalogValue.Analog rdf:resource="600000001"/></cim:AnalogValue>
+
+<cim:AnalogValue rdf:ID="1004100411"><cim:IdentifiedObject.aliasName>AnalogValue1004100411</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>AnalogValue1004100411</cim:IdentifiedObject.name><cim:MeasurementValue.timeStamp>2024-08-13T19:34:00.000</cim:MeasurementValue.timeStamp><cim:AnalogValue.value>122.2</cim:AnalogValue.value><cim:AnalogValue.Analog rdf:resource="600000002"/></cim:AnalogValue>
+
+<cim:DiscreteValue rdf:ID="2000000001"><cim:IdentifiedObject.aliasName>DiscreteValue2000000001</cim:IdentifiedObject.aliasName><cim:IdentifiedObject.name>DiscreteValue2000000001</cim:IdentifiedObject.name><cim:MeasurementValue.timeStamp>2024-08-13T19:36:00.000</cim:MeasurementValue.timeStamp><cim:DiscreteValue.value>1</cim:DiscreteValue.value><cim:DiscreteValue.Discrete rdf:resource="700000001"/></cim:DiscreteValue>
+
+</rdf:RDF>
